@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="32" viewBox="0 0 192 32">
+<path fill="#202c61" d="M0 0H192V32H0Z"/>
+<g fill="none" stroke="#f6bf55" stroke-width="1.5">
+<path d="M0 3H192M0 29H192M0 16Q12 -3 24 16T48 16T72 16T96 16T120 16T144 16T168 16T192 16M0 16Q12 35 24 16T48 16T72 16T96 16T120 16T144 16T168 16T192 16"/>
+</g>
+<g id="flower" fill="#ffb28e"><path d="M6 16L10 14 12 9 14 14 18 16 14 18 12 23 10 18Z"/><circle cx="36" cy="16" r="3" fill="#ffe18b"/></g>
+<use href="#flower" x="48"/><use href="#flower" x="96"/><use href="#flower" x="144"/>
+</svg>
